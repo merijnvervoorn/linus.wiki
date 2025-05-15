@@ -22,15 +22,11 @@ Its primary goal is to provide a smooth and efficient Linux setup without the ha
 
 LINUS follows a structured sequence of steps, prompting you for input at each stage:
 
-1. **Uninstall Unnecessary Packages** — Remove bloatware and unnecessary pre-installed applications.
-2. **Install Essential Applications** — Set up your core tools and utilities.
-3. **Install Extra Applications** — Optional applications for enhanced productivity.
-4. **Install Brave Browser** — Choose if you want an additional browser.
-5. **Update Applications** — Ensure all packages are up to date.
-6. **Clean Up the System** — Free up space and optimize performance.
-7. **Set Up Tailscale** — Configure secure networking with ease.
-8. **Configure Git Globally** — Set up Git for version control.
-9. **Set Up Dotfiles** — Apply your personalized configurations seamlessly.
+1. **Installing Applications** — Remove bloatware and set up your tools and utilities.
+2. **Updating and Cleaning Up** — Ensure all packages are up to date, and clean up anything we created.
+3. **Setting Up Tailscale** — Configure secure networking with ease.
+4. **Configuring Git Globally** — Set up Git for version control.
+5. **Setting Up Dotfiles** — Apply your personalized configurations seamlessly.
 
 You can choose which steps to perform, allowing for a fully customized setup experience.
 
@@ -40,19 +36,12 @@ You can choose which steps to perform, allowing for a fully customized setup exp
 
 Each step of the LINUS script is documented in its own dedicated Wiki page:
 
-1. [[Uninstalling Unnecessary Packages](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-2. [[Installing Essential Applications](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-3. [[Installing Extra Applications](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-4. [[Installing Brave Browser](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-5. [[Updating Applications](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-6. [[Cleaning Up the System](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-7. [[Setting Up Tailscale](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-8. [[Configuring Git Globally](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-9. [[Setting Up Dotfiles](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-10. [[Advanced Usage](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-11. [[Troubleshooting](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-12. [[Contributing](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-13. [[License and Acknowledgments](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
+
+1. [Installing Applications](https://github.com/merijnvervoorn/LINUS/wiki/1.-Installing-Applications)
+2. [Updating and Cleaning Up](https://github.com/merijnvervoorn/LINUS/wiki/2.-Updating-and-Cleaning-Up)
+3. [Setting Up Tailscale](https://github.com/merijnvervoorn/LINUS/wiki/3.-Setting-up-Tailscale)
+4. [Configuring Git Globally](https://github.com/merijnvervoorn/LINUS/wiki/4.-Configuring-Git-Globally)
+5. [Setting Up Dotfiles](https://github.com/merijnvervoorn/LINUS/wiki/5.-Setting-Up-Dotfiles)
 
 Click on any link to explore detailed instructions, configuration options, and troubleshooting tips for each stage.
 
@@ -60,6 +49,4 @@ Click on any link to explore detailed instructions, configuration options, and t
 
 ### 📌 **Next Steps**
 
-* [[Get Started with Uninstalling Unnecessary Packages →](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
-
-Happy Linux-ing! 🐧
+* [Get Started with Uninstalling Unnecessary Packages →](https://github.com/merijnvervoorn/LINUS/wiki/1.-Installing-Applications)
