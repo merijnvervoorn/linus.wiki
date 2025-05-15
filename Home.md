@@ -49,4 +49,4 @@ Click on any link to explore detailed instructions, configuration options, and t
 
 ### 📌 **Next Steps**
 
-* [Get Started with Uninstalling Unnecessary Packages →](https://github.com/merijnvervoorn/LINUS/wiki/1.-Installing-Applications)
+* [Get Started with Installing Applications →](https://github.com/merijnvervoorn/LINUS/wiki/1.-Installing-Applications)
