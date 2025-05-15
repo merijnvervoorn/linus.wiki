@@ -40,6 +40,52 @@ sudo apt update && sudo apt upgrade -y
 * `python3` & `python3-pip`: Python and its package manager
 * `vlc`: Media player
 
+### 🗑️ **Office Applications Removed:**
+
+* LibreOffice Draw
+* LibreOffice Base
+* LibreOffice Math
+
+These applications are deleted to streamline the office suite.
+
+```bash
+sudo rm /usr/share/applications/libreoffice-draw.desktop
+sudo rm /usr/share/applications/libreoffice-base.desktop
+sudo rm /usr/share/applications/libreoffice-math.desktop
+```
+
+### 🛠️ **Flatpak Applications Installed:**
+
+* `Zen Browser`
+* `Discord`
+* `Spotify`
+
+```bash
+sudo flatpak install flathub app.zen_browser.zen
+sudo flatpak install flathub com.discordapp.Discord
+sudo flatpak install flathub com.spotify.Client
+```
+
+### 🌐 **Internet Tools:**
+
+* `OBS Studio`: Streaming and screen recording
+* `FFmpeg`: Multimedia framework
+
+```bash
+sudo add-apt-repository -y ppa:obsproject/obs-studio
+sudo apt install -y ffmpeg obs-studio
+```
+
+### 💻 **Visual Studio Code**
+
+The script fetches the latest stable version of VS Code and installs it:
+
+```bash
+wget -q --content-disposition -O code_latest.deb "https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64"
+sudo apt install -y ./code_latest.deb
+rm -f code_latest.deb
+```
+
 ---
 
 ## ⚙️ **How It Works**
@@ -50,25 +96,7 @@ During script execution, you will be prompted:
 Do you want to install essential applications? (y/n)
 ```
 
-If you confirm, the script executes the `install_essentials` function, which:
-
-1. Installs command-line utilities:
-
-   ```bash
-   sudo apt install curl wget neofetch samba
-   ```
-
-2. Runs a full system update:
-
-   ```bash
-   sudo apt update && sudo apt upgrade -y
-   ```
-
-3. Installs applications:
-
-   ```bash
-   sudo apt install -y audacity calibre firefox flatpak flathub gimp git gnome-tweaks gnome-shell-extensions kdenlive libreoffice onedrive python3 python3-pip vlc
-   ```
+If you confirm, the script executes the `install_essentials` function, which installs all the software packages listed above, performs system updates, and removes unwanted LibreOffice components.
 
 ---
 
@@ -113,4 +141,4 @@ If you encounter issues during installation:
 
 ---
 
-[[⬅️ Back to Uninstalling Unnecessary Packages](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#) | [[➡️ Next: Installing Extra Applications](https://github.com/merijnvervoorn/LINUS/wiki/_new#)](#)
+[[⬅️ Back to Uninstalling Unnecessary Packages](https://github.com/merijnvervoorn/LINUS/wiki/Installing-Essential-Applications/_edit#)](#) | [[➡️ Next: Installing Extra Applications](https://github.com/merijnvervoorn/LINUS/wiki/Installing-Essential-Applications/_edit#)](#)
